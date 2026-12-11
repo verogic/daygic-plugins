@@ -53,7 +53,7 @@ enum Command {
         #[arg(long)]
         url: String,
         /// The publisher's public key file.
-        #[arg(long, default_value = "channel/keys/talogic.pub")]
+        #[arg(long, default_value = "channel/keys/verogic.pub")]
         public_key: PathBuf,
     },
     /// Signs the channel index with CHANNEL_SIGNING_KEY (writes index.json.sig).
@@ -68,7 +68,7 @@ enum Command {
         #[arg(long, default_value = "channel/index.json")]
         index: PathBuf,
         /// The channel's public key file.
-        #[arg(long, default_value = "channel/keys/talogic.pub")]
+        #[arg(long, default_value = "channel/keys/verogic.pub")]
         public_key: PathBuf,
         /// Package files to verify too.
         packages: Vec<PathBuf>,

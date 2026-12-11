@@ -70,7 +70,7 @@ jobs:
         run: |
           mkdir -p dist/site/keys dist/site/schemas
           cp channel/index.json channel/index.json.sig dist/site/
-          cp channel/keys/talogic.pub dist/site/keys/
+          cp channel/keys/verogic.pub dist/site/keys/
           cp -r packages/plugin-contract/schemas/. dist/site/schemas/
       - uses: actions/upload-pages-artifact@v4
         with:
