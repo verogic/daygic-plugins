@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.file.share.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.file.share.schema.json",
   "title": "DriveFileShare",
   "description": "Share a file with someone. No email is sent. Undo takes the share back.",
   "type": "object",

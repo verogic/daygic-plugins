@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/contacts.lookup.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/contacts.lookup.schema.json",
   "title": "ContactsLookup",
   "description": "Find contacts by name or email, at action time, for the person to choose from. Every match is shown, none is picked, and nothing is kept.",
   "type": "object",

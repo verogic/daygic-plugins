@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/channel-index.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/channel-index.schema.json",
   "title": "ChannelIndex",
   "description": "The index.json of a daygic plugin channel: the plugins it lists and what each version may do.",
   "type": "object",

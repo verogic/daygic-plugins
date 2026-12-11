@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.file.create.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.file.create.schema.json",
   "title": "DriveFileCreate",
   "description": "Save a new text file.",
   "type": "object",

@@ -16,7 +16,7 @@ mod tests {
             "id": "google-tasks",
             "name": "Google Tasks",
             "version": "1.0.0",
-            "publisher": "talogic",
+            "publisher": "verogic",
             "api": "daygic:plugin@0.1.0",
             "capabilities": ["tasks.create"],
             "auth": { "kind": "oauth2-pkce", "preset": "google", "scopes": ["s"] },

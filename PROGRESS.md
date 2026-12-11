@@ -7,7 +7,7 @@
 - 2026-12-02 `packages/plugin-sdk`: the WIT world `daygic:plugin@0.1.0` (`wit/`, in the SDK so the crate can be published), its bindings, `world::export_plugin!`, HTTP through the host (`WasiHttp`, `read_reply`), and `testing::FakeHttp` for native tests.
 - 2026-12-02 `apps/google-tasks`: the Google Tasks plugin moved from daygic (`apps/desktop/src-tauri/src/features/google_tasks`) as a WebAssembly component (`smith run build-component -p google-tasks`). Create with the idempotency marker, complete, undo, preview, and `google-tasks.lists.read` for the default list setting.
 - 2026-12-02 Sign-in for any platform: auth kinds `none`, `oauth2-pkce` (preset or own URLs and client), `api-key`, `basic`; `inject` for the header; `expose_to_plugin` and `host.credential()` for IMAP and request signing; `validate_manifest` checks `plugin.json` against its schema.
-- 2026-12-02 The talogic channel: `channel/index.json` lists Google Tasks (not released yet: no package), checked by `validate_channel_index` and against each plugin's `plugin.json`. daygic reads it from `https://raw.githubusercontent.com/talogic-automation/daygic-plugins/main/channel/index.json`.
+- 2026-12-02 The verogic channel: `channel/index.json` lists Google Tasks (not released yet: no package), checked by `validate_channel_index` and against each plugin's `plugin.json`. daygic reads it from `https://raw.githubusercontent.com/verogic/daygic-plugins/main/channel/index.json`.
 
 - 2026-12-02 First crates.io release prepared: MIT licence file, repository metadata, and `smith ci pack` fixed (the app's path dependencies carried a version, which broke `cargo package` when smith packed both crates at once). `CARGO_REGISTRY_TOKEN` is a repository secret.
 
@@ -27,11 +27,11 @@
 
 - 2026-12-03 daygic runs every plugin in its plugin host (daygic PRs 87 to 91): the native slices are gone, and daygic reads the channel from GitHub Pages and checks each index and package.
 
-- 2026-12-04 Google Tasks answers `google-tasks.tasks.status`: the status of up to 40 tasks daygic made (`needsAction`, `completed`, or `missing`), read only, so a task completed or opened again in Google Tasks follows in daygic (talogic-automation/daygic#113).
+- 2026-12-04 Google Tasks answers `google-tasks.tasks.status`: the status of up to 40 tasks daygic made (`needsAction`, `completed`, or `missing`), read only, so a task completed or opened again in Google Tasks follows in daygic (verogic/daygic#113).
 
 ## Remaining
 
-- Check every plugin in the running daygic app on a real account (talogic-automation/daygic#92).
-- A backup of the talogic channel signing key, and its rotation plan (talogic-automation/daygic#93).
+- Check every plugin in the running daygic app on a real account (verogic/daygic#92).
+- A backup of the verogic channel signing key, and its rotation plan (verogic/daygic#93).
 - The email account: more than one account (#17).
 - New plugins: Slack, Teams, Jira, Confluence and Git (#18); Telegram and Bluesky (#19); the WhatsApp, Facebook, Instagram and X APIs (#20); Steam and GOG (#21).

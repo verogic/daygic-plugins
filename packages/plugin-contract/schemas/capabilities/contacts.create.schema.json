@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/contacts.create.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/contacts.create.schema.json",
   "title": "ContactsCreate",
   "description": "Add a contact to the person's own contacts.",
   "type": "object",

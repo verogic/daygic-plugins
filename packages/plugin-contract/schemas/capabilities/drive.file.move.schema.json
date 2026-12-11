@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.file.move.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.file.move.schema.json",
   "title": "DriveFileMove",
   "description": "Move a file to another folder. Undo moves it back.",
   "type": "object",

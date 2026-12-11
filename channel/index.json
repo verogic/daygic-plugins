@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "channel": "talogic",
-  "name": "talogic",
-  "description": "The official daygic plugins, made by talogic.",
-  "homepage": "https://github.com/talogic-automation/daygic-plugins",
+  "channel": "verogic",
+  "name": "verogic",
+  "description": "The official daygic plugins, made by verogic.",
+  "homepage": "https://github.com/verogic/daygic-plugins",
   "plugins": [
     {
       "id": "google-tasks",
       "name": "Google Tasks",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Adds the to-dos from your day to Google Tasks and marks them done. You approve each one in the Outbox.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/google-tasks",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/google-tasks",
       "versions": [
         {
           "version": "0.0.0",
@@ -37,9 +37,9 @@
     {
       "id": "google-calendar",
       "name": "Google Calendar",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Adds the events from your day to Google Calendar, after you approve each one. It never sends an invitation, and it warns when you are busy then.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/google-calendar",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/google-calendar",
       "versions": [
         {
           "version": "0.0.0",
@@ -65,9 +65,9 @@
     {
       "id": "gmail-drafts",
       "name": "Gmail drafts",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Saves the emails from your day as Gmail drafts, after you approve each one. It never sends and never reads your mail.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/gmail-drafts",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/gmail-drafts",
       "versions": [
         {
           "version": "0.0.0",
@@ -91,9 +91,9 @@
     {
       "id": "google-contacts",
       "name": "Google Contacts",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Finds people in your Google Contacts when you address an email or invite a guest, showing every match for you to choose. If you turn it on, it also adds contacts after you approve each one.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/google-contacts",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/google-contacts",
       "versions": [
         {
           "version": "0.0.0",
@@ -119,9 +119,9 @@
     {
       "id": "google-drive",
       "name": "Google Drive",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Finds and reads your Drive files when you ask, keeping nothing. Saves notes from your day, and changes, moves, shares or bins files only after you approve each one, with a clear preview and an undo. It never deletes a file.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/google-drive",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/google-drive",
       "versions": [
         {
           "version": "0.0.0",
@@ -152,9 +152,9 @@
     {
       "id": "email-account",
       "name": "Email account",
-      "publisher": "talogic",
+      "publisher": "verogic",
       "description": "Reads your Inbox and Sent folder for Read my history, read only: nothing in your mailbox changes. It signs in with your address and an app password, which it can read.",
-      "homepage": "https://github.com/talogic-automation/daygic-plugins/tree/main/apps/email-account",
+      "homepage": "https://github.com/verogic/daygic-plugins/tree/main/apps/email-account",
       "versions": [
         {
           "version": "0.0.0",

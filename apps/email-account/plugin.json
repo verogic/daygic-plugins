@@ -2,7 +2,7 @@
   "id": "email-account",
   "name": "Email account",
   "version": "0.0.0",
-  "publisher": "talogic",
+  "publisher": "verogic",
   "api": "daygic:plugin@0.1.0",
   "capabilities": ["email-account.mail.read", "email-account.provider.read"],
   "own_capabilities": {

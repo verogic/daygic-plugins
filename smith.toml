@@ -14,7 +14,7 @@ defaults = "2026.11"
 # npm scope for Node packages. Default: @ and the namespace.
 # scope = "@daygic-plugins"
 # Go module path prefix for Go projects
-module_prefix = "github.com/talogic-automation/daygic-plugins"
+module_prefix = "github.com/verogic/daygic-plugins"
 
 [ci]
 # Pipelines to generate: "github", "azure", "gitlab", "circleci", "bitbucket", or several.
