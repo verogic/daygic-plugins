@@ -2,7 +2,7 @@
   "id": "google-contacts",
   "name": "Google Contacts",
   "version": "0.0.0",
-  "publisher": "talogic",
+  "publisher": "verogic",
   "api": "daygic:plugin@0.1.0",
   "capabilities": ["contacts.lookup", "contacts.create"],
   "auth": {

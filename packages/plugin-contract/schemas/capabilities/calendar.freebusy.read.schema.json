@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/calendar.freebusy.read.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/calendar.freebusy.read.schema.json",
   "title": "CalendarFreebusyRead",
   "description": "Read when the person is busy in a time window. Nothing is kept.",
   "type": "object",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/plugin-manifest.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/plugin-manifest.schema.json",
   "title": "PluginManifest",
   "description": "The plugin.json of a daygic plugin package.",
   "type": "object",
@@ -52,7 +52,7 @@
             "kind": { "const": "oauth2-pkce" },
             "preset": {
               "enum": ["google", "microsoft"],
-              "description": "A provider daygic knows, with the talogic OAuth client."
+              "description": "A provider daygic knows, with the verogic OAuth client."
             },
             "authorize_url": { "type": "string", "pattern": "^https://" },
             "token_url": { "type": "string", "pattern": "^https://" },
