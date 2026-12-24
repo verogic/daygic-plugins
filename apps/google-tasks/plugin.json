@@ -13,7 +13,7 @@
   "own_capabilities": {
     "google-tasks.lists.read": {
       "kind": "query",
-      "owner": "vicagic",
+      "owner": "assistant",
       "payload_schema": {
         "type": "object",
         "additionalProperties": false

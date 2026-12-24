@@ -64,7 +64,7 @@ pub fn check_owners(manifest: &Value) -> Result<(), Vec<String>> {
         .into_iter()
         .flatten()
         .filter(|(_, capability)| capability["owner"].as_str().is_none())
-        .map(|(name, _)| format!("/own_capabilities/{name}: give its owner, daygic or vicagic"))
+        .map(|(name, _)| format!("/own_capabilities/{name}: give its owner, daygic or assistant"))
         .collect();
     if broken.is_empty() {
         Ok(())
@@ -210,10 +210,10 @@ mod tests {
         assert_eq!(
             check_owners(&manifest),
             Err(vec![
-                "/own_capabilities/example.items.read: give its owner, daygic or vicagic".to_string()
+                "/own_capabilities/example.items.read: give its owner, daygic or assistant".to_string()
             ])
         );
-        manifest["own_capabilities"]["example.items.read"]["owner"] = json!("vicagic");
+        manifest["own_capabilities"]["example.items.read"]["owner"] = json!("assistant");
         assert_eq!(check_owners(&manifest), Ok(()));
         assert_eq!(check_owners(&json!({})), Ok(()));
     }

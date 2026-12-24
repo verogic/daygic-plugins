@@ -1,6 +1,6 @@
 //! Who may call a capability (daygic ADR 0044, section 8). daygic owns the reads that build
-//! context. vicagic, the assistant, owns the actions and the lookups. The host refuses a call
-//! from an app that does not own the capability.
+//! context. The assistant owns the actions and the lookups (it was vicagic until daygic ADR 0059).
+//! The host refuses a call from an app that does not own the capability.
 
 use serde_json::Value;
 
@@ -11,12 +11,12 @@ use super::capability_schemas_contract::schema_of;
 pub enum CapabilityOwner {
     /// daygic, the context hub: reads that build context, such as history reads.
     Daygic,
-    /// vicagic, the assistant: actions through the Outbox, and lookups.
-    Vicagic,
+    /// daygic's assistant: actions through the Outbox, and lookups.
+    Assistant,
 }
 
 impl CapabilityOwner {
-    /// The name in a schema or a manifest: `daygic` or `vicagic`.
+    /// The name in a schema or a manifest: `daygic` or `assistant`.
     ///
     /// # Returns
     ///
@@ -24,7 +24,7 @@ impl CapabilityOwner {
     pub fn as_str(self) -> &'static str {
         match self {
             Self::Daygic => "daygic",
-            Self::Vicagic => "vicagic",
+            Self::Assistant => "assistant",
         }
     }
 
@@ -32,7 +32,8 @@ impl CapabilityOwner {
     ///
     /// # Parameters
     ///
-    /// - `text`: `daygic` or `vicagic`.
+    /// - `text`: `daygic` or `assistant`. `vicagic`, the old name, still reads as the assistant,
+    ///   for packages that a channel published before daygic ADR 0059.
     ///
     /// # Returns
     ///
@@ -40,7 +41,7 @@ impl CapabilityOwner {
     pub fn parse(text: &str) -> Option<Self> {
         match text {
             "daygic" => Some(Self::Daygic),
-            "vicagic" => Some(Self::Vicagic),
+            "assistant" | "vicagic" => Some(Self::Assistant),
             _ => None,
         }
     }
@@ -87,7 +88,7 @@ mod tests {
         for (name, _) in STANDARD_CAPABILITIES {
             assert!(standard_owner(name).is_some(), "{name}");
         }
-        assert_eq!(standard_owner("tasks.create"), Some(CapabilityOwner::Vicagic));
+        assert_eq!(standard_owner("tasks.create"), Some(CapabilityOwner::Assistant));
         assert_eq!(standard_owner("tasks.delete"), None);
     }
 
@@ -109,9 +110,15 @@ mod tests {
 
     #[test]
     fn names_go_both_ways() {
-        for owner in [CapabilityOwner::Daygic, CapabilityOwner::Vicagic] {
+        for owner in [CapabilityOwner::Daygic, CapabilityOwner::Assistant] {
             assert_eq!(CapabilityOwner::parse(owner.as_str()), Some(owner));
         }
         assert_eq!(CapabilityOwner::parse("host"), None);
+    }
+
+    #[test]
+    fn the_old_name_still_reads_as_the_assistant() {
+        assert_eq!(CapabilityOwner::parse("vicagic"), Some(CapabilityOwner::Assistant));
+        assert_eq!(CapabilityOwner::Assistant.as_str(), "assistant");
     }
 }
