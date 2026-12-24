@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/tasks.complete.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/tasks.complete.schema.json",
   "title": "TasksComplete",
   "description": "Mark a to-do done.",
   "type": "object",

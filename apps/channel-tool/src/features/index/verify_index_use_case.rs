@@ -42,9 +42,9 @@ mod tests {
     fn index_with_demo(dir: &Path) -> std::path::PathBuf {
         let path = dir.join("index.json");
         let index = json!({
-            "format": 1, "channel": "talogic", "name": "talogic",
+            "format": 1, "channel": "verogic", "name": "verogic",
             "plugins": [{
-                "id": "demo", "name": "Demo", "publisher": "talogic", "description": "d",
+                "id": "demo", "name": "Demo", "publisher": "verogic", "description": "d",
                 "versions": [{
                     "version": "0.0.0", "api": "daygic:plugin@0.1.0", "capabilities": ["tasks.create"],
                     "network_hosts": [], "sockets": [], "auth_kind": "none", "scopes": [],
@@ -63,7 +63,7 @@ mod tests {
         let key = signing_key_from(&pair.private).unwrap();
         let package = pack_plugin_for_tests(dir.path(), "0.1.0", &key);
         let index = index_with_demo(dir.path());
-        let url = "https://github.com/talogic-automation/daygic-plugins/releases/download/demo@0.1.0/demo-0.1.0.daygic-plugin";
+        let url = "https://github.com/verogic/daygic-plugins/releases/download/demo@0.1.0/demo-0.1.0.daygic-plugin";
         assert_eq!(
             set_package(&index, &package, url, &pair.public).unwrap(),
             ("demo".to_string(), "0.1.0".to_string())

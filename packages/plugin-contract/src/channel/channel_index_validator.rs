@@ -35,10 +35,10 @@ mod tests {
     }
 
     #[test]
-    fn the_talogic_channel_matches_its_plugins() {
+    fn the_verogic_channel_matches_its_plugins() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
         let index = validate_channel_index(&read(&root.join("channel/index.json"))).unwrap();
-        assert_eq!(index.channel.as_str(), "talogic");
+        assert_eq!(index.channel.as_str(), "verogic");
         assert!(!index.plugins.is_empty());
         for plugin in &index.plugins {
             let path = root

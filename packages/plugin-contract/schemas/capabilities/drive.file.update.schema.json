@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.file.update.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.file.update.schema.json",
   "title": "DriveFileUpdate",
   "description": "Change the text of a text file. Undo puts back the revision from before.",
   "type": "object",

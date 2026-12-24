@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.file.trash.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.file.trash.schema.json",
   "title": "DriveFileTrash",
   "description": "Move a file to the bin. It can be restored; nothing is ever deleted.",
   "type": "object",

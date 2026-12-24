@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://talogic-automation.github.io/daygic-plugins/schemas/capabilities/drive.search.schema.json",
+  "$id": "https://verogic.github.io/daygic-plugins/schemas/capabilities/drive.search.schema.json",
   "title": "DriveSearch",
   "description": "Find files whose name or text holds the words. Nothing is kept.",
   "type": "object",

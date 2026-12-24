@@ -2,7 +2,7 @@
   "id": "google-drive",
   "name": "Google Drive",
   "version": "0.0.0",
-  "publisher": "talogic",
+  "publisher": "verogic",
   "api": "daygic:plugin@0.1.0",
   "capabilities": [
     "drive.search",

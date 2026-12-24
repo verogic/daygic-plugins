@@ -41,7 +41,7 @@ pub(crate) mod tests {
         fs::write(
             plugin.join("plugin.json"),
             json!({
-                "id": "demo", "name": "Demo", "version": "0.0.0", "publisher": "talogic",
+                "id": "demo", "name": "Demo", "version": "0.0.0", "publisher": "verogic",
                 "api": "daygic:plugin@0.1.0", "capabilities": ["tasks.create"],
                 "auth": { "kind": "none" }, "network_hosts": []
             })

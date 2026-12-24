@@ -43,11 +43,11 @@ mod tests {
             "ed25519:{}",
             STANDARD.encode(key.verifying_key().to_bytes())
         );
-        let index = br#"{"format":1,"channel":"talogic","name":"talogic","plugins":[]}"#;
+        let index = br#"{"format":1,"channel":"verogic","name":"verogic","plugins":[]}"#;
         let signature = STANDARD.encode(key.sign(index).to_bytes());
         let read = verify_signed_index(index, &signature, &public).unwrap();
-        assert_eq!(read.channel.as_str(), "talogic");
-        let changed = br#"{"format":1,"channel":"evil","name":"talogic","plugins":[]}"#;
+        assert_eq!(read.channel.as_str(), "verogic");
+        let changed = br#"{"format":1,"channel":"evil","name":"verogic","plugins":[]}"#;
         assert_eq!(
             verify_signed_index(changed, &signature, &public).unwrap_err(),
             "the signature does not match"
