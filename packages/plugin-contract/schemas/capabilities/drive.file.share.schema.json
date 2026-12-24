@@ -35,6 +35,7 @@
   },
   "x-daygic": {
     "kind": "action",
+    "owner": "assistant",
     "version": 1,
     "writes_to_others": true
   }
